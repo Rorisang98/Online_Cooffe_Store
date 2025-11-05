@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Coffee Bliss</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#cart">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="home">
+            <div class="hero">
+                <h2>Welcome to Coffee Bliss</h2>
+                <p>Your perfect cup of coffee awaits!</p>
+                <button>Explore Now</button>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We serve freshly brewed coffee and delightful treats.</p>
+        </section>
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <img src="espresso.jpg" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Rich and bold, just as you love it.</p>
+                    <button class="add-to-cart" data-item="Espresso" data-price="20.99">Add to Cart</button>
+                    <p></p>
+                    <span>R20.99</span>
+                </div>
+                
+                <div class="item">
+                    <img src="Cappuccino.jpg" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>A perfect blend of milk and coffee.</p>
+                    <button class="add-to-cart" data-item="Cappuccino" data-price="30.49">Add to Cart</button>
+                    <p></p>
+                    <span>R30.49</span>
+                </div>
+                <div class="item">
+                    <img src="latte.jpg" alt="Latte">
+                    <h3>Latte</h3>
+                    <p>Warm, creamy, and delightful.</p>
+                     <button class="add-to-cart" data-item="Latte" data-price="49.99">Add to Cart</button>
+                    <p></p>
+                    <span>R49.99</span>
+                </div>
+                <div class="item">Mocha
+                    <img src="mocha.jpg" alt="Mocha">
+                    <h3>Mocha</h3>
+                    <p>Chocolate and coffee harmony.</p>
+                    <button class="add-to-cart" data-item="Mocha" data-price="70.49">Add to Cart</button>
+                    <p></p>
+                    <span>R70.49</span>
+                </div>
+            </div>
+        </section> 
+
+        <section id="cart">
+            <div class="cart-display">
+                <h3>Cart</h3>
+                <ul class="cart-items">
+                    <li>Your cart is empty.</li>
+                </ul>
+                <p class="total-price"><strong>Total: R0.00</strong></p>
+            </div>
+        </section> 
+
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Coffee Bliss. All rights reserved.</p>
+    </footer>
+    <script src="script.js" defer></script>
+
+
+
+<div class="modal hidden">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Menu Item Details</h3>
+        <p>More information about the item will be displayed here.</p>
+    </div>
+</div>
+
+
+</body>
+</html>
